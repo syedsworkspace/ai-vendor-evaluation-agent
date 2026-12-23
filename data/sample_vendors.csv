@@ -1,0 +1,6 @@
+vendor_id,vendor_name,category,unit_price,on_time_delivery_pct,defect_rate_pct,lead_time_days,iso_certified,financial_health_ok,single_source
+V001,Apex Solar Components,Solar Cells,165,96.5,1.6,28,true,true,false
+V002,Dalian Precision Metals,Copper Busbars,137,84.0,4.8,96,true,true,true
+V003,Bharat Industrial Supply,Mounting Hardware,74,92.0,3.0,20,false,true,false
+V004,Lumina Grid Electronics,Inverter Modules,250,98.0,0.8,42,true,true,false
+V005,Kaveri Extrusions,Aluminum Frames,103,79.5,7.2,32,false,false,false
